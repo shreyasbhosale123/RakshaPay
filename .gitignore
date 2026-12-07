@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Private configuration
+.env
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+!data/raw/README.md
+!data/processed/README.md
+
+# Model files
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db 
