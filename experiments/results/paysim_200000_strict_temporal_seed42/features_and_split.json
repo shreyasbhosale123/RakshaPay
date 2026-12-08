@@ -1,0 +1,37 @@
+{
+  "feature_set": "strict",
+  "features": {
+    "amount_log": "log(1+amount). Known when the transaction is requested; log tames the heavy right tail.",
+    "type_CASH_IN": "One-hot transaction type; type is chosen by the customer before execution.",
+    "type_CASH_OUT": "One-hot transaction type.",
+    "type_DEBIT": "One-hot transaction type.",
+    "type_PAYMENT": "One-hot transaction type.",
+    "type_TRANSFER": "One-hot transaction type.",
+    "hour_sin": "sin of hour-of-day (step mod 24). Time is known at request time; cyclic encoding keeps 23h close to 0h.",
+    "hour_cos": "cos of hour-of-day.",
+    "orig_balance_before_log": "log(1+oldbalanceOrg): sender balance BEFORE the transaction, held by the sender's own bank.",
+    "orig_balance_zero": "1 if the sender's balance before the transaction is 0.",
+    "amount_to_balance": "log(1 + amount/(oldbalanceOrg+1)): how much of the balance is being moved. Uses pre-transaction values only. NOTE: strong in PaySim because simulated fraudsters drain accounts.",
+    "dest_is_merchant": "1 if nameDest starts with 'M'. The prefix is visible at request time; the raw id is not used."
+  },
+  "excluded_columns": {
+    "isFraud": "This is the label we predict.",
+    "isFlaggedFraud": "Output of PaySim's built-in rule (TRANSFER > 200,000). It is derived from fraud logic, so using it would mean learning an existing detector, and in PaySim every flagged row is fraud.",
+    "nameOrig": "Raw account id: high-cardinality identifier; a model would memorise ids instead of behaviour.",
+    "nameDest": "Raw account id (only the M/C prefix is used).",
+    "step": "Raw absolute time: with a random split it lets the model learn simulation-specific time windows. Only hour-of-day is used.",
+    "newbalanceOrig": "Post-transaction state; in PaySim it is also affected by simulator bookkeeping that differs for fraud rows. Excluded from 'strict'.",
+    "oldbalanceDest": "Receiver balance held by the receiving institution; missing (0) for merchants; excluded from 'strict'.",
+    "newbalanceDest": "Post-transaction receiver state; excluded from 'strict'."
+  },
+  "split": "temporal",
+  "split_overlap": {
+    "train_rows": 160798,
+    "test_rows": 38978,
+    "train_fraud_rate": 0.0007089640418413164,
+    "test_fraud_rate": 0.003258248242598389,
+    "identical_rows_in_both": 0,
+    "test_accounts_also_in_train": 4431,
+    "test_accounts_total": 77346
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "model": "Random Forest",
+  "method": "Chronological fit / validation / final-test split",
+  "sample_size_requested": 200000,
+  "seed": 42,
+  "validation_start_step": 294,
+  "rows": {
+    "fit": 124565,
+    "validation": 36233,
+    "final_test": 38978
+  },
+  "fraud_cases": {
+    "fit": 97,
+    "validation": 17,
+    "final_test": 127
+  },
+  "threshold_selection": {
+    "criterion": "maximum F1 on validation set",
+    "selected_threshold": 0.5899108013541732,
+    "validation_best_f1": 1.0
+  },
+  "final_test_metrics_at_default_threshold_0_5": {
+    "threshold": 0.5,
+    "n": 38978,
+    "positives": 127,
+    "precision": 0.9918032786885246,
+    "recall": 0.952755905511811,
+    "f1": 0.9718875502008032,
+    "pr_auc": 0.9993867408740694,
+    "roc_auc": 0.9999979732784876,
+    "accuracy": 0.9998204115141875,
+    "prevalence": 0.003258248242598389,
+    "confusion_matrix": {
+      "tn": 38850,
+      "fp": 1,
+      "fn": 6,
+      "tp": 121
+    },
+    "classification_report": {
+      "legit": {
+        "precision": 0.9998455836936381,
+        "recall": 0.9999742606367918,
+        "f1-score": 0.9999099180254031,
+        "support": 38851.0
+      },
+      "fraud": {
+        "precision": 0.9918032786885246,
+        "recall": 0.952755905511811,
+        "f1-score": 0.9718875502008032,
+        "support": 127.0
+      },
+      "accuracy": 0.9998204115141875,
+      "macro avg": {
+        "precision": 0.9958244311910813,
+        "recall": 0.9763650830743014,
+        "f1-score": 0.9858987341131031,
+        "support": 38978.0
+      },
+      "weighted avg": {
+        "precision": 0.9998193798674887,
+        "recall": 0.9998204115141875,
+        "f1-score": 0.9998186141946852,
+        "support": 38978.0
+      }
+    }
+  },
+  "final_test_metrics_at_validation_selected_threshold": {
+    "threshold": 0.5899108013541732,
+    "n": 38978,
+    "positives": 127,
+    "precision": 0.9918032786885246,
+    "recall": 0.952755905511811,
+    "f1": 0.9718875502008032,
+    "pr_auc": 0.9993867408740694,
+    "roc_auc": 0.9999979732784876,
+    "accuracy": 0.9998204115141875,
+    "prevalence": 0.003258248242598389,
+    "confusion_matrix": {
+      "tn": 38850,
+      "fp": 1,
+      "fn": 6,
+      "tp": 121
+    },
+    "classification_report": {
+      "legit": {
+        "precision": 0.9998455836936381,
+        "recall": 0.9999742606367918,
+        "f1-score": 0.9999099180254031,
+        "support": 38851.0
+      },
+      "fraud": {
+        "precision": 0.9918032786885246,
+        "recall": 0.952755905511811,
+        "f1-score": 0.9718875502008032,
+        "support": 127.0
+      },
+      "accuracy": 0.9998204115141875,
+      "macro avg": {
+        "precision": 0.9958244311910813,
+        "recall": 0.9763650830743014,
+        "f1-score": 0.9858987341131031,
+        "support": 38978.0
+      },
+      "weighted avg": {
+        "precision": 0.9998193798674887,
+        "recall": 0.9998204115141875,
+        "f1-score": 0.9998186141946852,
+        "support": 38978.0
+      }
+    }
+  },
+  "important_note": "The validation set selected the threshold. The final test set was not used for threshold selection. This threshold experiment uses a model trained on the earlier fit partition, so compare it cautiously with the original baseline model trained on the full outer training partition."
+}

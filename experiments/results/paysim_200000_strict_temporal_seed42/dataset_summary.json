@@ -1,0 +1,82 @@
+{
+  "source": "PaySim CSV (auto-detected in data/raw), sample_size=200000",
+  "raw_rows": 199776,
+  "missing_values_per_column": {
+    "step": 0,
+    "type": 0,
+    "amount": 0,
+    "nameOrig": 0,
+    "oldbalanceOrg": 0,
+    "newbalanceOrig": 0,
+    "nameDest": 0,
+    "oldbalanceDest": 0,
+    "newbalanceDest": 0,
+    "isFraud": 0,
+    "isFlaggedFraud": 0
+  },
+  "duplicate_rows_raw": 0,
+  "cleaning_log": {
+    "rows_in": 199776,
+    "removed_duplicates": 0,
+    "removed_missing": 0,
+    "removed_invalid": 0,
+    "rows_out": 199776
+  },
+  "clean_rows": 199776,
+  "fraud_rows": 241,
+  "fraud_rate": 0.0012063511132468364,
+  "imbalance_ratio_legit_per_fraud": 827.9460580912863,
+  "rows_and_fraud_by_type": [
+    {
+      "type": "CASH_IN",
+      "rows": 43794,
+      "fraud": 0
+    },
+    {
+      "type": "CASH_OUT",
+      "rows": 70369,
+      "fraud": 127
+    },
+    {
+      "type": "DEBIT",
+      "rows": 1318,
+      "fraud": 0
+    },
+    {
+      "type": "PAYMENT",
+      "rows": 67498,
+      "fraud": 0
+    },
+    {
+      "type": "TRANSFER",
+      "rows": 16797,
+      "fraud": 114
+    }
+  ],
+  "fraud_outside_TRANSFER_CASH_OUT": 0,
+  "isFlaggedFraud_rows": 1,
+  "isFlaggedFraud_true_positives": 1,
+  "isFlaggedFraud_recall": 0.004149377593360996,
+  "fraud_to_merchant_rows": 0,
+  "fraud_where_sender_drained_to_zero": 236,
+  "unique_senders": 199763,
+  "senders_with_one_transaction_pct": 99.99349228836171,
+  "unique_receivers": 174184,
+  "unique_accounts": 373934,
+  "accounts_both_sender_and_receiver": 13,
+  "max_receiver_in_degree": 7,
+  "step_range": [
+    1,
+    741
+  ],
+  "amount_describe": {
+    "count": 199776.0,
+    "mean": 180137.70217218282,
+    "std": 604441.6180902565,
+    "min": 0.37,
+    "25%": 13376.9775,
+    "50%": 75595.43,
+    "75%": 209371.3475,
+    "max": 47542583.98
+  }
+}

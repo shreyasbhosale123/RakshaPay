@@ -1,0 +1,41 @@
+{
+  "stages": [
+    "data",
+    "baselines"
+  ],
+  "config": {
+    "data_path": null,
+    "sample_size": 200000,
+    "use_fixture": false,
+    "fixture_rows": 20000,
+    "feature_set": "strict",
+    "restrict_to_fraud_types": false,
+    "test_size": 0.2,
+    "split_strategy": "temporal",
+    "seed": 42,
+    "graph_max_edges": 50000,
+    "num_clients": 3,
+    "partition_strategy": "dirichlet",
+    "dirichlet_alpha": 0.5,
+    "fl_rounds": 10,
+    "local_epochs": 2,
+    "batch_size": 512,
+    "learning_rate": 0.01,
+    "gnn_epochs": 30,
+    "gnn_hidden": 32,
+    "extra": {
+      "run_name": null
+    }
+  },
+  "is_fixture": false,
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "networkx": "3.7"
+  },
+  "seconds": 23.1
+}

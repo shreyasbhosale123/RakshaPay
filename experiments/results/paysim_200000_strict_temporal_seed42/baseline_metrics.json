@@ -1,0 +1,106 @@
+{
+  "Logistic Regression": {
+    "threshold": 0.5,
+    "n": 38978,
+    "positives": 127,
+    "precision": 0.03248912765413149,
+    "recall": 1.0,
+    "f1": 0.06293359762140734,
+    "pr_auc": 0.3563918366027663,
+    "roc_auc": 0.9909527151684094,
+    "accuracy": 0.9029709066652983,
+    "prevalence": 0.003258248242598389,
+    "confusion_matrix": {
+      "tn": 35069,
+      "fp": 3782,
+      "fn": 0,
+      "tp": 127
+    },
+    "classification_report": {
+      "legit": {
+        "precision": 1.0,
+        "recall": 0.9026537283467607,
+        "f1-score": 0.9488365800865801,
+        "support": 38851.0
+      },
+      "fraud": {
+        "precision": 0.03248912765413149,
+        "recall": 1.0,
+        "f1-score": 0.06293359762140734,
+        "support": 127.0
+      },
+      "accuracy": 0.9029709066652983,
+      "macro avg": {
+        "precision": 0.5162445638270657,
+        "recall": 0.9513268641733803,
+        "f1-score": 0.5058850888539937,
+        "support": 38978.0
+      },
+      "weighted avg": {
+        "precision": 0.9968476094004842,
+        "recall": 0.9029709066652983,
+        "f1-score": 0.9459500882508504,
+        "support": 38978.0
+      }
+    }
+  },
+  "Random Forest": {
+    "threshold": 0.5,
+    "n": 38978,
+    "positives": 127,
+    "precision": 0.9918032786885246,
+    "recall": 0.952755905511811,
+    "f1": 0.9718875502008032,
+    "pr_auc": 0.9954540714891875,
+    "roc_auc": 0.9999789220962706,
+    "accuracy": 0.9998204115141875,
+    "prevalence": 0.003258248242598389,
+    "confusion_matrix": {
+      "tn": 38850,
+      "fp": 1,
+      "fn": 6,
+      "tp": 121
+    },
+    "classification_report": {
+      "legit": {
+        "precision": 0.9998455836936381,
+        "recall": 0.9999742606367918,
+        "f1-score": 0.9999099180254031,
+        "support": 38851.0
+      },
+      "fraud": {
+        "precision": 0.9918032786885246,
+        "recall": 0.952755905511811,
+        "f1-score": 0.9718875502008032,
+        "support": 127.0
+      },
+      "accuracy": 0.9998204115141875,
+      "macro avg": {
+        "precision": 0.9958244311910813,
+        "recall": 0.9763650830743014,
+        "f1-score": 0.9858987341131031,
+        "support": 38978.0
+      },
+      "weighted avg": {
+        "precision": 0.9998193798674887,
+        "recall": 0.9998204115141875,
+        "f1-score": 0.9998186141946852,
+        "support": 38978.0
+      }
+    },
+    "feature_importances": {
+      "amount_to_balance": 0.4179715431747677,
+      "orig_balance_before_log": 0.13362182147371868,
+      "type_CASH_IN": 0.09215202346828358,
+      "amount_log": 0.07762336544751287,
+      "dest_is_merchant": 0.0690848302421972,
+      "type_PAYMENT": 0.054967697791319034,
+      "type_TRANSFER": 0.04590834386113541,
+      "orig_balance_zero": 0.033858772043293565,
+      "type_CASH_OUT": 0.03330396304030466,
+      "hour_sin": 0.026129251452685645,
+      "hour_cos": 0.014315783845258123,
+      "type_DEBIT": 0.0010626041595234923
+    }
+  }
+}
