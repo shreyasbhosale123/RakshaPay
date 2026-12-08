@@ -25,4 +25,10 @@ data/processed/*
 
 # OS files
 .DS_Store
-Thumbs.db 
+Thumbs.db
+
+# --- added in Phase-I bundle ---
+# pytest cache
+.pytest_cache/
+# Results produced from the synthetic test fixture are not experimental evidence
+experiments/results/FIXTURE_*/

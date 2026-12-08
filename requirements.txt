@@ -1,0 +1,14 @@
+# RakshaPay Phase-I - Python 3.13 (tested on 3.13.x)
+#
+# Lower bounds = the first releases that publish Python 3.13 wheels.
+# Upper bounds stop a future major release from silently breaking the code.
+# Versions actually used in testing are listed in docs/implementation/windows_setup.md.
+
+numpy>=2.1,<3
+pandas>=2.2.3,<4
+scikit-learn>=1.6,<2
+networkx>=3.4,<4
+matplotlib>=3.9,<4
+seaborn>=0.13.2,<1
+torch>=2.6,<3            # On Windows, plain `pip install torch` installs the CPU build.
+pytest>=8,<10

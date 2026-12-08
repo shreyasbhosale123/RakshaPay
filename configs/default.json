@@ -1,0 +1,21 @@
+{
+  "data_path": null,
+  "sample_size": 200000,
+  "use_fixture": false,
+  "fixture_rows": 20000,
+  "feature_set": "strict",
+  "restrict_to_fraud_types": false,
+  "test_size": 0.2,
+  "split_strategy": "stratified",
+  "seed": 42,
+  "graph_max_edges": 50000,
+  "num_clients": 3,
+  "partition_strategy": "dirichlet",
+  "dirichlet_alpha": 0.5,
+  "fl_rounds": 10,
+  "local_epochs": 2,
+  "batch_size": 512,
+  "learning_rate": 0.01,
+  "gnn_epochs": 30,
+  "gnn_hidden": 32
+}
