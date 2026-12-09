@@ -1,0 +1,24 @@
+{
+  "nodes": 98127,
+  "edges": 50000,
+  "customers": 81245,
+  "merchants": 16882,
+  "density": 5.192749674114922e-06,
+  "mean_in_degree": 0.5095437545222008,
+  "max_in_degree": 4,
+  "mean_out_degree": 0.5095437545222008,
+  "max_out_degree": 2,
+  "nodes_with_total_degree_1_pct": 98.2053868965728,
+  "weakly_connected_components": 48127,
+  "largest_wcc_nodes": 5,
+  "largest_wcc_share_pct": 0.005095437545222009,
+  "fraud_edges": 71,
+  "fraud_edge_rate": 0.00142,
+  "nodes_touching_fraud": 142,
+  "fraud_edges_by_type": {
+    "CASH_OUT": 37,
+    "TRANSFER": 34
+  },
+  "build_seconds": 1.37,
+  "max_edges_setting": 50000
+}
