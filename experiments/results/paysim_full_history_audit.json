@@ -1,0 +1,24 @@
+{
+  "source_file": "PS_20174392719_1491204439457_log.csv",
+  "method": "two-pass chunked audit; no full graph created",
+  "test_size": 0.2,
+  "temporal_cutoff_step": 355.0,
+  "rows": {
+    "total": 6362620,
+    "fit_train": 5113884,
+    "final_test": 1248736
+  },
+  "test_fraud_cases": 4250,
+  "test_history_overlap_pct": {
+    "sender_seen_anywhere_in_training": 0.24833111242088,
+    "sender_seen_as_prior_sender": 0.2279104630602465,
+    "sender_seen_as_prior_receiver": 0.020420649360633474,
+    "receiver_seen_anywhere_in_training": 51.77819811393281,
+    "both_endpoints_seen_in_training": 0.1275689977705456,
+    "at_least_one_endpoint_seen_in_training": 51.89896022858314
+  },
+  "unique_training_accounts_any_role": 7284982,
+  "unique_training_senders": 5107768,
+  "unique_training_receivers": 2178399,
+  "interpretation_note": "PaySim institution/account identifiers are synthetic. These overlap rates measure history availability under this temporal split; they are not evidence of real-bank account reuse."
+}
